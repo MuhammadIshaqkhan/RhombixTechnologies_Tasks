@@ -1,0 +1,102 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'poppins', sans-serif;
+}
+.app{
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(120deg, #b72121, #c442c4);
+  padding: 10px;
+}
+.todoapp{
+  width: 100%;
+  max-width: 540px;
+  margin: 100px auto 20px;
+  padding: 40px 30px 70px;
+  background: #c3bbc3;
+  border-radius: 10px
+}
+.todoapp h2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  color: #422942;
+}
+.todoapp h2 img{
+  width: 40px;
+  margin-left: 20px;
+  border-radius: 40px;
+}
+.row{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  background: #72b05a;
+  border-radius:30px;
+  padding-left: 20px;
+}
+input{
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+button{
+  border: none;
+  outline: none;
+  padding: 16px 50px;
+  background: #c442c4;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 40px;
+}
+ul li{
+  list-style: none;
+  padding: 12px 8px 12px 50px;
+  font-size: 17px;
+  user-select: none;
+  cursor: pointer;
+  position: relative;
+}
+ul li::before{
+  content: '';
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background:url(05.avif);
+  background-size: cover;
+  background-position: center;
+  top: 12px;
+  left: 8px;
+}
+ul li.check{
+  color: #555;
+  text-decoration: line-through;
+}
+ul li.check::before{
+  background-image: url(06.webp);
+}
+ul li span{
+  font-size: 16px;
+  color: #666;
+  position: absolute;
+  right: 0px;
+  top: 5px;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+
+}
+ul li span:hover{
+  background-color: #9f8a8a;
+  color: #9a1e1e;
+  border-radius: 50%;
+}
